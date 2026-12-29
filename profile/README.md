@@ -5,7 +5,7 @@
 Small, reusable, open-source libraries and apps for flight simulation in the browser: real USB cockpit hardware over
 WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county built only from public data,
 and a free ground school. Plain JavaScript, no drivers, no desktop software. Take one piece or all
-<!-- count -->28<!-- /count -->.
+<!-- count -->29<!-- /count -->.
 
 **Browse them with pictures:** https://avioweave.github.io/ · **Try the sim:** https://avioweave.github.io/sim/
 
@@ -35,7 +35,7 @@ Flight instruments drawn in the browser, and a designer for building a real pane
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave Cockpit](https://github.com/avioweave/cockpit) `v0.4.0` | A dashboard of flight instruments drawn in the browser | [Open](https://avioweave.github.io/cockpit/) |
-| [AvioWeave Cockpit Designer](https://github.com/avioweave/cockpit-designer) `v0.4.1` | Drag-and-drop dashboards with a laser-cut panel export | [Open](https://avioweave.github.io/cockpit-designer/) |
+| [AvioWeave Cockpit Designer](https://github.com/avioweave/cockpit-designer) `v0.4.2` | Drag-and-drop dashboards with a laser-cut panel export | [Open](https://avioweave.github.io/cockpit-designer/) |
 
 ### Hardware controllers
 
@@ -53,6 +53,7 @@ Small libraries that read (and light) real USB flight hardware straight from a w
 | [AvioWeave Yoke](https://github.com/avioweave/yoke) `v0.1.3` | A USB flight yoke with switches and a key, read from the browser | [Open](https://avioweave.github.io/yoke/) |
 | [AvioWeave Rudder Pedals](https://github.com/avioweave/rudder-pedals) `v0.1.2` | USB rudder pedals with toe brakes, read from the browser | [Open](https://avioweave.github.io/rudder-pedals/) |
 | [AvioWeave HOTAS](https://github.com/avioweave/hotas) `v0.1.5` | A flight stick and twin throttle, read from the browser | [Open](https://avioweave.github.io/hotas/) |
+| [AvioWeave Controls](https://github.com/avioweave/controls) `v0.1.1` | Bindings and calibration for every USB flight device, game controller and the keyboard, per vehicle type | [Open](https://avioweave.github.io/controls/) |
 
 ### Radio and audio
 
@@ -85,7 +86,7 @@ The AvioWeave icon, logos, colors and type, with guidelines for using them.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.2.0` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
+| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.2.1` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
 <!-- repos:end -->
 
 Each repository has its own README, demo and MIT license for its code. AvioWeave name, icons, logos and social
