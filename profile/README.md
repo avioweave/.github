@@ -81,9 +81,10 @@ The AvioWeave icon, logos, colors and type, with guidelines for using them.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.1.0` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
+| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.1.1` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
 <!-- repos:end -->
 
-Each repository has its own README, demo and MIT license. npm packages, when published, use the `@avioweave/<name>`
-scope. Made by [Lewis Moten](https://github.com/lewismoten). This page is generated from
-[repos.json](https://github.com/avioweave/avioweave.github.io/blob/main/repos.json).
+Each repository has its own README, demo and MIT license for its code. AvioWeave name, icons, logos and social
+preview images are © Lewis Moten; see [TRADEMARKS](https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md).
+npm packages, when published, use the `@avioweave/<name>` scope. Made by [Lewis Moten](https://github.com/lewismoten).
+This page is generated from [repos.json](https://github.com/avioweave/avioweave.github.io/blob/main/repos.json).
