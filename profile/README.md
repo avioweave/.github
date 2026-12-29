@@ -5,7 +5,7 @@
 Small, reusable, open-source libraries and apps for flight simulation in the browser: real USB cockpit hardware over
 WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county built only from public data,
 and a free ground school. Plain JavaScript, no drivers, no desktop software. Take one piece or all
-<!-- count -->29<!-- /count -->.
+<!-- count -->30<!-- /count -->.
 
 **Browse them with pictures:** https://avioweave.github.io/ · **Try the sim:** https://avioweave.github.io/sim/
 
@@ -17,7 +17,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave Sim](https://github.com/avioweave/sim) `v0.3.2` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
-| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.7.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
+| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.8.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
 | [AvioWeave Maps](https://github.com/avioweave/maps) `v0.1.3` | World-wide ground material cells (grass, forest, fields, pavement, water) by coordinates; the sim's ground comes from them | [Open](https://avioweave.github.io/maps/) |
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
 | [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
@@ -27,6 +27,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 | [AvioWeave Surfaces](https://github.com/avioweave/surfaces) `v0.1.0` | Procedural three.js ground: grass, fields, rocks and boulders, soil, forest floor, sand, river rocks, snow, through the seasons | [Open](https://avioweave.github.io/surfaces/) |
 | [AvioWeave Railroad](https://github.com/avioweave/railroad) `v0.1.0` | Procedural three.js railroad models: track that looks active, lightly used or disused, turnouts and yard ladders, signals, crossing gates, timber and steel trestles that follow a curve, depots and seeded rolling stock | [Open](https://avioweave.github.io/railroad/) |
 | [AvioWeave Plants](https://github.com/avioweave/plants) `v0.1.0` | Procedural three.js wildflowers, weeds, ferns, grasses and vines: 41 species through the year by date and zone, wind, distance tiers | [Open](https://avioweave.github.io/plants/) |
+| [AvioWeave Astronomy](https://github.com/avioweave/astronomy) `v0.1.0` | An accurate night sky for three.js: stars, Sun, Moon, planets, comets, Milky Way, constellations, eclipses, aurora, meteors, satellites, plus telescopes and observatories. | [Open](https://avioweave.github.io/astronomy/) |
 
 ### Cockpit and instruments
 
@@ -78,7 +79,7 @@ Helpers for adding new hardware to the family.
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave USB Tester](https://github.com/avioweave/usb-tester) | A web page for finding out what an unknown USB device says | [Open](https://avioweave.github.io/usb-tester/) |
-| [AvioWeave Trace](https://github.com/avioweave/trace) `v0.1.0` | Draw tracks, roads, crossings and bridges over public aerial imagery and export GeoJSON for review | [Open](https://avioweave.github.io/trace/) |
+| [AvioWeave Trace](https://github.com/avioweave/trace) `v0.2.0` | Draw tracks, roads, crossings and bridges over public aerial imagery and export GeoJSON for review | [Open](https://avioweave.github.io/trace/) |
 
 ### Brand
 
