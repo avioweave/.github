@@ -5,7 +5,7 @@
 Small, reusable, open-source libraries and apps for flight simulation in the browser: real USB cockpit hardware over
 WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county built only from public data,
 and a free ground school. Plain JavaScript, no drivers, no desktop software. Take one piece or all
-<!-- count -->22<!-- /count -->.
+<!-- count -->23<!-- /count -->.
 
 **Browse them with pictures:** https://avioweave.github.io/ · **Try the sim:** https://avioweave.github.io/sim/
 
@@ -21,7 +21,8 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
 | [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
 | [AvioWeave People](https://github.com/avioweave/people) `v0.3.0` | Rigged 3D characters for browser games and flight demos | [Open](https://avioweave.github.io/people/) |
-| [AvioWeave Trees](https://github.com/avioweave/trees) `v0.1.0` | Procedural three.js trees: 33 species through every season, with levels of detail and a forest renderer | [Open](https://avioweave.github.io/trees/) |
+| [AvioWeave Trees](https://github.com/avioweave/trees) `v0.1.1` | Procedural three.js trees: 33 species through every season, with levels of detail and a forest renderer | [Open](https://avioweave.github.io/trees/) |
+| [AvioWeave Materials](https://github.com/avioweave/materials) `v0.1.0` | Shared three.js materials and shader chunks, with a catalog to copy from | [Open](https://avioweave.github.io/materials/) |
 
 ### Cockpit and instruments
 
