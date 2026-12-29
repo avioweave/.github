@@ -1,3 +1,5 @@
+[![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](https://avioweave.github.io/brand/social-preview-640.jpg)](https://avioweave.github.io/)
+
 ## <img src="https://avioweave.github.io/brand/avioweave-icon-rounded.svg" width="32" height="32" alt="AvioWeave icon"> AvioWeave
 
 Small, reusable, open-source libraries and apps for flight simulation in the browser: real USB cockpit hardware over
