@@ -5,7 +5,7 @@
 Small, reusable, open-source libraries and apps for flight simulation in the browser: real USB cockpit hardware over
 WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county built only from public data,
 and a free ground school. Plain JavaScript, no drivers, no desktop software. Take one piece or all
-<!-- count -->26<!-- /count -->.
+<!-- count -->27<!-- /count -->.
 
 **Browse them with pictures:** https://avioweave.github.io/ · **Try the sim:** https://avioweave.github.io/sim/
 
@@ -16,13 +16,13 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.2.4` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
-| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.5.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
+| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.2.5` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
+| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.6.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
 | [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
 | [AvioWeave People](https://github.com/avioweave/people) `v0.3.0` | Rigged 3D characters for browser games and flight demos | [Open](https://avioweave.github.io/people/) |
 | [AvioWeave Trees](https://github.com/avioweave/trees) `v0.2.0` | Procedural three.js trees: 43 species (palms too) through every season, light through the leaves, wind up to hurricanes, levels of detail and a forest renderer | [Open](https://avioweave.github.io/trees/) |
-| [AvioWeave Materials](https://github.com/avioweave/materials) `v0.1.0` | Shared three.js materials and shader chunks, with a catalog to copy from | [Open](https://avioweave.github.io/materials/) |
+| [AvioWeave Materials](https://github.com/avioweave/materials) `v0.1.1` | Shared three.js materials and shader chunks, with a catalog to copy from | [Open](https://avioweave.github.io/materials/) |
 | [AvioWeave Surfaces](https://github.com/avioweave/surfaces) `v0.1.0` | Procedural three.js ground: grass, fields, rocks and boulders, soil, forest floor, sand, river rocks, snow, through the seasons | [Open](https://avioweave.github.io/surfaces/) |
 
 ### Cockpit and instruments
@@ -91,6 +91,7 @@ Recently published, not sorted into a group yet.
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave Railroad](https://github.com/avioweave/railroad) | Procedural three.js railroad models: track with active/light/disused wear, turnouts, signals, crossing gates, trestles, depots and rolling stock. Part of AvioWeave. | [Open](https://avioweave.github.io/railroad/) |
+| [AvioWeave Maps](https://github.com/avioweave/maps) `v0.1.3` | World-wide ground material cells (grass, forest, fields, pavement, water) for browser flight sims, by coordinates. First area: Warren County, VA. | [Open](https://avioweave.github.io/maps/) |
 <!-- repos:end -->
 
 Each repository has its own README, demo and MIT license for its code. AvioWeave name, icons, logos and social
