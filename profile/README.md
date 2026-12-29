@@ -1,4 +1,4 @@
-## AvioWeave
+## <img src="https://avioweave.github.io/brand/avioweave-icon-rounded.svg" width="32" height="32" alt="AvioWeave icon"> AvioWeave
 
 Small, reusable, open-source libraries and apps for flight simulation in the browser: real USB cockpit hardware over
 WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county built only from public data,
